@@ -1,0 +1,11 @@
+Arjun Mehta | arjun.mehta@example.com | Chennai
+B.Tech Computer Science, 2025 - CGPA 8.4
+
+Skills: Python, pandas, numpy, scikit-learn, CrewAI, LangChain, Streamlit, FastAPI, Git, Docker
+
+Projects:
+- Multi-agent blog writer using CrewAI and Groq, deployed on Streamlit Cloud
+- RAG chatbot over college PDFs with LangChain and ChromaDB
+- House price prediction with scikit-learn (R2 0.87)
+
+Internship: AI Intern, DataNest Labs (6 months) - built REST APIs with FastAPI for an LLM summarisation service.
