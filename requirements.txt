@@ -1,0 +1,6 @@
+crewai[litellm]==1.15.1
+crewai-tools==1.15.1
+streamlit>=1.40
+python-dotenv
+pypdf
+pandas
