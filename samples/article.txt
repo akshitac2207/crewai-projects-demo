@@ -1,0 +1,13 @@
+How AI Is Changing Farming in India
+
+Agriculture employs nearly half of India's workforce, but small farmers still struggle with unpredictable weather, pests and low prices. AI is starting to change that.
+
+Weather and sowing advice: AI models combine satellite images and weather data to tell farmers the best day to sow. In pilot programmes in Andhra Pradesh, farmers who followed AI sowing advisories reported yields up to 30% higher.
+
+Pest detection: Farmers can now take a photo of a leaf on their phone and an AI app identifies the disease in seconds and suggests treatment. This reduces unnecessary pesticide use.
+
+Price forecasting: AI tools predict mandi prices a few weeks ahead, helping farmers decide when to sell instead of selling in a rush right after harvest.
+
+Soil health: Low-cost sensors with AI analysis tell farmers exactly which nutrients their soil lacks, cutting fertiliser costs.
+
+Challenges remain: many farmers lack smartphones or reliable internet, and most apps are not available in local languages. Experts say the next step is voice-based AI assistants in Indian languages, so that any farmer can simply ask a question and get an answer.

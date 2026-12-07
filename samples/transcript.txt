@@ -1,0 +1,17 @@
+Weekly Product Sync - Monday 10:00 AM
+Attendees: Priya (PM), Rahul (Backend), Ananya (Design), Karthik (QA)
+
+Priya: Morning everyone. Main agenda is the mobile app launch and the login bug.
+Rahul: The login bug is fixed on staging. It was a token expiry issue. I still need to push it to production.
+Priya: Can you do that by Wednesday?
+Rahul: Yes, Wednesday is fine.
+Karthik: I'll run the full regression test on staging before that, I can finish by Tuesday evening.
+Ananya: The new onboarding screens are ready. I shared them in Figma yesterday.
+Priya: They look great. Let's go with version B of the onboarding, the one with three steps instead of five.
+Ananya: Okay, I'll hand over the final assets to Rahul by Thursday.
+Priya: On the launch date, we discussed 15th or 22nd. Given the QA timeline, let's fix it as the 22nd.
+Rahul: Agreed, the 22nd gives us buffer.
+Priya: Also, we decided to drop the dark mode feature from this release. It moves to the next version.
+Karthik: Should I write test cases for push notifications?
+Priya: Yes please, by Friday.
+Priya: Great, that's all. Thanks everyone.

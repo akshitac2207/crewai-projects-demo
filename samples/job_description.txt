@@ -1,0 +1,10 @@
+Job Title: Junior Python Developer (AI/ML)
+Location: Bengaluru (Hybrid)
+
+Requirements:
+- Strong Python skills (pandas, numpy)
+- Experience building LLM apps or AI agents (LangChain, CrewAI or similar)
+- Familiarity with REST APIs and Git/GitHub
+- Basic knowledge of machine learning (scikit-learn)
+- Good communication skills
+Nice to have: Streamlit or FastAPI, cloud deployment experience
